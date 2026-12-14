@@ -16,23 +16,30 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/cyruszhng-afk/career-workbench-agent">🧭 Career Workbench</a></h3>
+      <p>A local-first AI job-search workspace for organizing career experiences, tailoring role-specific resumes, tracing claims to source facts, and preserving application snapshots.</p>
+      <p><a href="https://github.com/cyruszhng-afk/career-workbench-agent">View project</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/cyruszhng-afk/Energy-Mix-Analysis-Agent">⚡ Energy Mix Analysis Agent</a></h3>
       <p>An energy analysis app that combines JavaScript tools with optional Qwen reporting. It calculates country profiles, compares energy mixes, scores transitions, flags anomalies, and forecasts trends from CSV data.</p>
       <p><a href="https://energy-agent.cyruszheng.asia">Live demo</a> · <a href="https://github.com/cyruszhng-afk/Energy-Mix-Analysis-Agent">Source</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/cyruszhng-afk/Daily-Newspaper-Management">🗂️ Daily Newspaper Management</a></h3>
       <p>A Node.js dashboard MVP for collecting daily reports, tracking work progress, counting missing submissions, and handling alerts. It includes local JSON storage and a Feishu Bitable adapter boundary.</p>
       <p><a href="https://github.com/cyruszhng-afk/Daily-Newspaper-Management">View project</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/cyruszhng-afk/llm-course-project">💬 Qwen Dialogue Assistant</a></h3>
       <p>A lightweight static web app for ongoing Qwen conversations through an API that follows the OpenAI format. Set up for GitHub Pages.</p>
       <p><a href="https://github.com/cyruszhng-afk/llm-course-project">View project</a></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>🧭 What I focus on</h3>
       <p>I care about useful interfaces, AI workflows with traceable data, and small tools that are easy to inspect and run.</p>
     </td>
